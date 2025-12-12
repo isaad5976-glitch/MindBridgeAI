@@ -1,0 +1,7 @@
+{
+  "name": "MindBridge AI",
+  "description": "A multimodal mental wellness companion providing empathetic support, breathing exercises, and coping strategies.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
